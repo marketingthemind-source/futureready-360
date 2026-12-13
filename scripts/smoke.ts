@@ -1,0 +1,16 @@
+import { PGlite } from '@electric-sql/pglite';
+import { Db } from '../src/server/db';
+import { createApp } from '../src/server/app';
+import { seed } from '../src/server/seed';
+const t0=Date.now();
+const db = new Db(new PGlite()); await db.init(); await seed(db);
+console.log('seed ms', Date.now()-t0);
+const app = createApp(db);
+const call = async (m:string,p:string,tok?:string,body?:any)=>{const r=await app.fetch(new Request('http://x'+p,{method:m,headers:{'content-type':'application/json',...(tok?{authorization:'Bearer '+tok}:{})},body:body?JSON.stringify(body):undefined}));return [r.status, await r.json()] as const;};
+const [,emp]=await call('POST','/api/auth/login',undefined,{email:'hr@ironbark.example',password:'Demo-Password-2026'});
+console.log(await call('GET','/api/employer/overview',emp.token));
+const [,mia]=await call('POST','/api/auth/login',undefined,{email:'mia@ironbark.example',password:'Demo-Password-2026'});
+const s=await call('GET','/api/me/summary',mia.token); console.log(s[0], s[1].netWorth, s[1].monthlyIncome, s[1].criteria.map((c:any)=>c.met));
+console.log(await call('GET','/api/me/goals',emp.token));
+const [,own]=await call('POST','/api/auth/login',undefined,{email:'owner@choosewealth.example',password:'Demo-Password-2026'});
+const o=await call('GET','/api/owner/metrics',own.token); console.log(o[0], o[1].metrics, o[1].mrr);

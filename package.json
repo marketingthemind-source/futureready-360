@@ -1,0 +1,37 @@
+{
+  "name": "fr360",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "dev": "vite",
+    "server": "tsx src/server/node.ts",
+    "build": "vite build",
+    "build:preview": "vite build --mode preview && sh scripts/postbuild-preview.sh",
+    "typecheck": "tsc -p .",
+    "start": "npm run build && tsx src/server/node.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@electric-sql/pglite": "0.6.0",
+    "@hono/node-server": "^2.1.11",
+    "hono": "^5.0.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "recharts": "^3.11.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  },
+  "type": "module"
+}
