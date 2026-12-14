@@ -22,14 +22,14 @@ function HeroMock() {
     <div className="row between"><strong>My Financial Life</strong><span className="pill demo">Sample</span></div>
     <div className="grid" style={{ marginTop: 12, gap: 10, gridTemplateColumns: 'repeat(3,minmax(0,1fr))' }}>
       {[['Net worth', '$184,200'], ['Monthly surplus', '+$640'], ['Emergency fund', '2.4 months']].map(([l, v]) =>
-        <div key={l} style={{ background: '#fff', borderRadius: 12, padding: 10, border: '1px solid #E4DCCB' }}><div style={{ fontSize: 12, color: '#5E625F', fontWeight: 600 }}>{l}</div><div style={{ fontWeight: 800, fontSize: 'clamp(14px,2.2vw,19px)' }}>{v}</div></div>)}
+        <div key={l} style={{ background: '#fff', borderRadius: 12, padding: 10, border: '1px solid #E1E4EA' }}><div style={{ fontSize: 12, color: '#686D79', fontWeight: 600 }}>{l}</div><div style={{ fontWeight: 800, fontSize: 'clamp(14px,2.2vw,19px)' }}>{v}</div></div>)}
     </div>
     <svg viewBox={`0 0 ${w} ${h + 6}`} style={{ width: '100%', marginTop: 12 }} aria-hidden="true">
-      <path d={path + ` L${w},${h + 6} L0,${h + 6} Z`} fill="#1F4D3A" opacity=".12" /><path d={path} fill="none" stroke="#1F4D3A" strokeWidth="3" strokeLinecap="round" />
+      <path d={path + ` L${w},${h + 6} L0,${h + 6} Z`} fill="#373F54" opacity=".12" /><path d={path} fill="none" stroke="#373F54" strokeWidth="3" strokeLinecap="round" />
     </svg>
     <div style={{ marginTop: 8, fontSize: 13 }}>
       <div className="row between"><span>Emergency fund</span><span>62%</span></div>
-      <div style={{ height: 8, background: '#F2ECDF', borderRadius: 9 }}><div style={{ width: '62%', height: '100%', background: '#C2A26A', borderRadius: 9 }} /></div>
+      <div style={{ height: 8, background: '#EEF0F4', borderRadius: 9 }}><div style={{ width: '62%', height: '100%', background: '#FA8E4D', borderRadius: 9 }} /></div>
     </div>
   </div>;
 }
@@ -45,7 +45,7 @@ export function Home() {
           <a className="btn" href="#start-trial">Start an employer trial</a>
           <a className="btn secondary" href="#request-demo">Request a demonstration</a>
         </div>
-        <p className="small" style={{ marginTop: 16, color: '#C9C4B8' }}>Employers fund access. Employees keep control. Employers only ever see de-identified, aggregated participation.</p>
+        <p className="small" style={{ marginTop: 16, color: '#C3C5CC' }}>Employers fund access. Employees keep control. Employers only ever see de-identified, aggregated participation.</p>
       </div>
       <HeroMock />
     </div></section>
@@ -89,17 +89,17 @@ export function Home() {
 
     <section className="band dark"><div className="in grid g2" style={{ alignItems: 'center' }}>
       <div>
-        <h2 style={{ color: 'var(--ivory)' }}>Your employer pays. You stay in control.</h2>
+        <h2 style={{ color: '#fff' }}>Your employer pays. You stay in control.</h2>
         <p className="muted">An employer administrator account cannot see an employee's financial position, goals, debts, super, insurance, health information, financial difficulties, adviser requests or intended retirement date. This is enforced inside the database, not just hidden in the interface.</p>
         <a className="btn gold" href="#privacy">How we protect privacy</a>
       </div>
-      <div className="card" style={{ background: '#1E2224', borderColor: '#3A3F42', color: 'var(--ivory)' }}>
-        <div className="small" style={{ color: '#C2A26A', fontWeight: 700, marginBottom: 8 }}>What an employer sees</div>
+      <div className="card" style={{ background: '#252B3A', borderColor: '#3E4559', color: '#fff' }}>
+        <div className="small" style={{ color: '#FA8E4D', fontWeight: 700, marginBottom: 8 }}>What an employer sees</div>
         <table><tbody>
           {[['Active employees', '15'], ['Completed private profile', '10'], ['Learners this year', '15'], ['Any individual\'s finances', 'Never'], ['Who asked for advice', 'Never']].map(([a, b]) =>
-            <tr key={a}><td style={{ borderColor: '#3A3F42' }}>{a}</td><td className="num" style={{ borderColor: '#3A3F42', fontWeight: 700 }}>{b}</td></tr>)}
+            <tr key={a}><td style={{ borderColor: '#3E4559' }}>{a}</td><td className="num" style={{ borderColor: '#3E4559', fontWeight: 700 }}>{b}</td></tr>)}
         </tbody></table>
-        <p className="small" style={{ color: '#B9B5AC', marginTop: 8 }}>Sample figures. Counts under 5 are hidden and others rounded to the nearest 5.</p>
+        <p className="small" style={{ color: '#C3C5CC', marginTop: 8 }}>Sample figures. Counts under 5 are hidden and others rounded to the nearest 5.</p>
       </div>
     </div></section>
 

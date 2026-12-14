@@ -62,10 +62,10 @@ export const Unapproved = () => <span className="pill reg">Unapproved calculator
 
 export function Logo({ size = 30 }: { size?: number }) {
   return <svg width={size} height={size} viewBox="0 0 40 40" aria-hidden="true">
-    <rect width="40" height="40" rx="11" fill="#1F4D3A" />
-    <path d="M10 27c4-1 7-4 9-8s5-7 11-8" stroke="#C2A26A" strokeWidth="3" fill="none" strokeLinecap="round" />
-    <circle cx="30" cy="11" r="3" fill="#FAF6EE" />
-    <path d="M10 31h20" stroke="#FAF6EE" strokeWidth="2" strokeLinecap="round" opacity=".6" />
+    <rect width="40" height="40" rx="10" fill="#373F54" />
+    <path d="M10 27c4-1 7-4 9-8s5-7 11-8" stroke="#FA8E4D" strokeWidth="3" fill="none" strokeLinecap="round" />
+    <circle cx="30" cy="11" r="3" fill="#5EBFB4" />
+    <path d="M10 31h20" stroke="#FFFFFF" strokeWidth="2" strokeLinecap="round" opacity=".6" />
   </svg>;
 }
 

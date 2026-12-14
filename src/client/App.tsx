@@ -103,9 +103,9 @@ export function App({ preview }: { preview: AppCtx['preview'] }) {
       <footer className="footer"><div className="in">
         <div className="row between" style={{ alignItems: 'flex-start' }}>
           <div style={{ maxWidth: 520 }}>
-            <div className="row" style={{ marginBottom: 10 }}><Logo size={26} /><strong style={{ color: 'var(--ivory)' }}>FutureReady 360</strong></div>
-            <p style={{ color: '#C2A26A', fontWeight: 700 }}>Your money. Your future. Your choice.</p>
-            <p>Technology provided by FutureReady 360, powered by Choose Wealth Financial Group. This prototype provides general information only and does not take into account your objectives, financial situation or needs.</p>
+            <div className="row" style={{ marginBottom: 10 }}><Logo size={26} /><strong style={{ color: '#fff' }}>FutureReady 360</strong></div>
+            <p style={{ color: '#FA8E4D', fontWeight: 700 }}>Your money. Your future. Your choice.</p>
+            <p>Technology provided by FutureReady 360, powered by Choose Wealth Financial Group. It's your life. Choose to live it well. This prototype provides general information only and does not take into account your objectives, financial situation or needs.</p>
           </div>
           <div className="row" style={{ gap: 18 }}>
             <a href="#privacy">Privacy and security</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#roadmap">Development checklist</a><a href="#demo-accounts">Demo accounts</a>

@@ -5,7 +5,7 @@ import { useApp } from './App';
 import { $, Field, Stat, Seg, Bar, Modal, Page, MoneyInput, SourcePill, Unapproved, DemoPill, FREQS, useApi, useToast, fmtDate, todayIso } from './ui';
 import { convert, Frequency, debtPlan, projectGoal, simulateCashflow, superIllustration, PER_YEAR, monthlyTotals } from '../shared/finance';
 
-const C = { forest: '#2C6A51', gold: '#C2A26A', charcoal: '#5E625F', teal: '#4E8FA0', rose: '#B5654F' };
+const C = { forest: '#5D6B8C', gold: '#FA8E4D', charcoal: '#8A898E', teal: '#5EBFB4', rose: '#D9534F' };
 const axisFmt = (v: number) => Math.abs(v) >= 100_000_00 ? `$${Math.round(v / 100_000_00) / 10}m`.replace('/10', '') : Math.abs(v) >= 100000 ? `$${Math.round(v / 100000)}k` : `$${Math.round(v / 100)}`;
 const kFmt = (v: number) => Math.abs(v) >= 1e8 ? `$${(v / 1e8).toFixed(1)}m` : Math.abs(v) >= 1e5 ? `$${Math.round(v / 1e5)}k` : `$${Math.round(v / 100)}`;
 const tip = { contentStyle: { background: 'var(--surface)', border: '1px solid var(--line)', borderRadius: 10, color: 'var(--ink)' }, formatter: (v: any) => $(v) };

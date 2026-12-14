@@ -115,7 +115,7 @@ export function Branding() {
   const { me, refresh } = useApp();
   const toast = useToast();
   const e = me!.employer;
-  const [f, setF] = useState({ brand_color: e.brand_color || '#1F4D3A', logo_text: e.logo_text || '', welcome_message: e.welcome_message || '', benefit_info: e.benefit_info || '' });
+  const [f, setF] = useState({ brand_color: e.brand_color || '#373F54', logo_text: e.logo_text || '', welcome_message: e.welcome_message || '', benefit_info: e.benefit_info || '' });
   const [err, setErr] = useState('');
   return <Page title="Portal branding" intro="Customise what your employees see when they sign in.">
     <div className="grid g2">

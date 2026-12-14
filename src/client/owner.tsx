@@ -29,7 +29,7 @@ export function Commercial() {
     </div>
     <div className="grid g2" style={{ marginTop: 16 }}>
       <div className="card"><h3>MRR by plan</h3>
-        <div style={{ height: 220 }}><ResponsiveContainer><BarChart data={byPlan}><CartesianGrid stroke="var(--line)" vertical={false} /><XAxis dataKey="name" tick={{ fontSize: 12, fill: 'var(--muted)' }} /><YAxis tickFormatter={kFmt} width={60} tick={{ fontSize: 12, fill: 'var(--muted)' }} /><Tooltip {...tip} /><RBar dataKey="mrr" name="MRR" fill="#2C6A51" radius={[6, 6, 0, 0]} /></BarChart></ResponsiveContainer></div>
+        <div style={{ height: 220 }}><ResponsiveContainer><BarChart data={byPlan}><CartesianGrid stroke="var(--line)" vertical={false} /><XAxis dataKey="name" tick={{ fontSize: 12, fill: 'var(--muted)' }} /><YAxis tickFormatter={kFmt} width={60} tick={{ fontSize: 12, fill: 'var(--muted)' }} /><Tooltip {...tip} /><RBar dataKey="mrr" name="MRR" fill="#5D6B8C" radius={[6, 6, 0, 0]} /></BarChart></ResponsiveContainer></div>
       </div>
       <div className="card"><h3>Engagement (aggregated)</h3>
         <table><tbody>
@@ -92,7 +92,7 @@ export function Forecast() {
         <div className="card" style={{ marginTop: 16 }}>
           <h3>Revenue and costs</h3>
           <div style={{ height: 300 }}><ResponsiveContainer><AreaChart data={data}><CartesianGrid stroke="var(--line)" vertical={false} /><XAxis dataKey="m" tick={{ fontSize: 12, fill: 'var(--muted)' }} /><YAxis tickFormatter={kFmt} width={64} tick={{ fontSize: 12, fill: 'var(--muted)' }} /><Tooltip {...tip} />
-            <Area dataKey="revenue" name="Revenue" stroke="#2C6A51" fill="#2C6A51" fillOpacity={.15} strokeWidth={2} /><Area dataKey="costs" name="Costs" stroke="#B5654F" fill="#B5654F" fillOpacity={.1} strokeWidth={2} /></AreaChart></ResponsiveContainer></div>
+            <Area dataKey="revenue" name="Revenue" stroke="#5EBFB4" fill="#5EBFB4" fillOpacity={.15} strokeWidth={2} /><Area dataKey="costs" name="Costs" stroke="#FA8E4D" fill="#FA8E4D" fillOpacity={.1} strokeWidth={2} /></AreaChart></ResponsiveContainer></div>
           <p className="small muted">Each employer pays {$(per.monthly)} per month at {p.seats} seats ({per.minimumApplied ? 'monthly minimum applies' : `${$(plan.price_per_seat_cents)} per seat`}). Forecasts are estimates, not predictions.</p>
         </div>
       </div>
